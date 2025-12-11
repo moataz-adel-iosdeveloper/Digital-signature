@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		717734E22E69E3E3000DACD8 /* Stocks.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 717734E12E69E3E3000DACD8 /* Stocks.pdf */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		717734C92E69E333000DACD8 /* testSignature.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = testSignature.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		717734E12E69E3E3000DACD8 /* Stocks.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Stocks.pdf; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -47,6 +52,7 @@
 			children = (
 				717734CB2E69E333000DACD8 /* testSignature */,
 				717734CA2E69E333000DACD8 /* Products */,
+				717734E12E69E3E3000DACD8 /* Stocks.pdf */,
 			);
 			sourceTree = "<group>";
 		};
@@ -122,6 +128,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				717734E22E69E3E3000DACD8 /* Stocks.pdf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -148,6 +155,7 @@
 				DEVELOPMENT_TEAM = TZB7826U6A;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = testSignature/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app requires access to your photo library to select a saved signature";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -176,6 +184,7 @@
 				DEVELOPMENT_TEAM = TZB7826U6A;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = testSignature/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app requires access to your photo library to select a saved signature";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
